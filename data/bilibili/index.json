@@ -1,9 +1,23 @@
 {
   "source": "bilibili",
-  "updated_at": "2026-11-25T19:53:23.766693+00:00",
-  "latest_issue": 129,
-  "total_issues": 45,
+  "updated_at": "2026-12-03T12:32:16.914580+00:00",
+  "latest_issue": 130,
+  "total_issues": 46,
   "issues": [
+    {
+      "issue": 130,
+      "type": "weekly",
+      "opus_id": "1277182407551746225",
+      "title": "Bili_Board术力口周榜第130期2026年12月2日第48周",
+      "year": 2026,
+      "date": "2026-12-02",
+      "week": 48,
+      "pub_time_str": "2026年12月02日 18:00",
+      "pub_ts": "1796205602",
+      "total_ranked": 20,
+      "source_url": "https://www.bilibili.com/opus/1277182407551746225",
+      "path": "weekly/issue_130_2026-12-02.json"
+    },
     {
       "issue": 129,
       "type": "weekly",
