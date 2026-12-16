@@ -1,9 +1,23 @@
 {
   "source": "niconico",
-  "updated_at": "2026-12-10T00:49:15.748522+00:00",
-  "latest_issue": 197,
-  "total_issues": 43,
+  "updated_at": "2026-12-16T19:54:04.872402+00:00",
+  "latest_issue": 198,
+  "total_issues": 44,
   "issues": [
+    {
+      "issue": 198,
+      "type": "weekly",
+      "opus_id": "1282377638604701768",
+      "title": "【2026/12/16】ニコニコ VOCALOID SONGS TOP20",
+      "year": 2026,
+      "date": "2026-12-16",
+      "week": 51,
+      "pub_time_str": "编辑于 2026年12月16日 19:01",
+      "pub_ts": "1797415211",
+      "total_ranked": 19,
+      "source_url": "https://www.bilibili.com/opus/1282377638604701768",
+      "path": "weekly/issue_198_2026-12-16.json"
+    },
     {
       "issue": 197,
       "type": "weekly",
